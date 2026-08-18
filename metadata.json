@@ -1,0 +1,6 @@
+{
+  "name": "Analogue 3D Landing Page",
+  "description": "High-fidelity, production-ready website layout for a product showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
